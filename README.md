@@ -82,9 +82,3 @@ The released implementation targets correctness and reproducibility in small
 to moderate dimensions. Near-boundary matrices can produce explicitly retained
 numerical failures; the audit notebook reports them before completed-replicate
 summaries are formed.
-
-## Before publication
-
-Add the final author list and article identifier to a citation file, and select
-the code license before creating the public GitHub repository. These legal and
-bibliographic choices are deliberately not guessed in this draft folder.
