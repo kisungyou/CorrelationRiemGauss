@@ -1,0 +1,13 @@
+model,split,score_reference,n_windows,mean_log_score,sd_log_score,mean_max_posterior,se_log_score
+cholesky_gmm,test,Lebesgue measure on free off-diagonal correlation entries,21,0.6940234061473841,2.6198582295576296,0.9653797992346704,0.5716999355714681
+cholesky_gmm,train,Lebesgue measure on free off-diagonal correlation entries,50,3.202986458358686,2.022368393027463,0.9073135398076149,0.286006080953412
+cholesky_gmm,validation,Lebesgue measure on free off-diagonal correlation entries,12,3.425261960728845,1.5146358433468203,0.8788931257515697,0.4372377059402713
+fisher_z_gmm,test,Lebesgue measure on free off-diagonal correlation entries,21,-2.367904361497606,3.923139874806076,0.9985379211137061,0.8560993065808772
+fisher_z_gmm,train,Lebesgue measure on free off-diagonal correlation entries,50,1.4436486214079307,2.4630845012113625,0.9673782151650133,0.34833275068840786
+fisher_z_gmm,validation,Lebesgue measure on free off-diagonal correlation entries,12,1.7883286595835048,1.2373850528327148,0.9383014085749705,0.35720229667209363
+qa_frechet_mixture,test,Lebesgue measure on free off-diagonal correlation entries,21,1.641119456145304,2.30396819264339,0.9010804972090657,0.5027670781694731
+qa_frechet_mixture,train,Lebesgue measure on free off-diagonal correlation entries,50,3.8027348880353755,1.6707577808513938,0.9029893248110902,0.23628083131204164
+qa_frechet_mixture,validation,Lebesgue measure on free off-diagonal correlation entries,12,3.606383631673077,1.6014250574478288,0.7486993324109933,0.46229159400225794
+raw_offdiag_gmm,test,Lebesgue measure on free off-diagonal correlation entries,21,-5.407869108295756,6.993350893155812,0.9204851545674616,1.5260742775844542
+raw_offdiag_gmm,train,Lebesgue measure on free off-diagonal correlation entries,50,0.42265613523882534,2.342722294996083,0.9724867016390182,0.3313109642457283
+raw_offdiag_gmm,validation,Lebesgue measure on free off-diagonal correlation entries,12,1.8549440399909258,1.2963005943027694,0.9934842459003778,0.37420974853568795

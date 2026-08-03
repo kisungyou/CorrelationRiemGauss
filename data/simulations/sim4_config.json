@@ -1,0 +1,17 @@
+{
+  "burnin": 2000,
+  "centers": "block,identity,equicorr",
+  "distance_restarts": 4,
+  "methods": "sir,rqmc-sir,mcmc,laplace",
+  "n_jobs": 8,
+  "n_proposal": 32768,
+  "n_samples": 2000,
+  "outdir": "results_manuscript/sim4_sampler",
+  "p_list": "3,4,5",
+  "proposal_scale": 2.0,
+  "reps": 50,
+  "rw_scale": 0.8,
+  "seed": 20260709,
+  "sigmas": "0.25,0.75",
+  "thin": 5
+}

@@ -1,0 +1,9 @@
+{
+  "planned_chains": 1600,
+  "planned_prior_chains": 16,
+  "planned_replication_prior_fits": 400,
+  "reported_replication_prior_fits": 400,
+  "successful_chains": 1600,
+  "successful_prior_chains": 16,
+  "successful_replication_prior_fits": 400
+}

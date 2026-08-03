@@ -1,0 +1,13 @@
+{
+  "columns": ["SPY", "EFA", "IEF", "GLD"],
+  "downloaded_utc": "2026-07-28T04:55:31.766033+00:00",
+  "n_rows": 5031,
+  "observed_end": "2025-12-31",
+  "observed_start": "2006-01-03",
+  "requested_end_exclusive": "2026-01-01",
+  "requested_start": "2006-01-03",
+  "sha256_of_omitted_adjusted_close_csv": "5a42c3f5199d4b30e87bef55c16aff660d99a8ae209a92a6381a255932bedc46",
+  "source": "Yahoo Finance via yfinance; auto_adjust=True; threads=False",
+  "yfinance_version": "0.2.66",
+  "raw_cache_redistributed": false
+}

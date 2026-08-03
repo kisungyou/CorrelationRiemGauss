@@ -1,0 +1,48 @@
+{
+  "root": "results_manuscript",
+  "csv_files": {
+    "results_manuscript/sim1_p2/figs/sim1_summary.csv": {
+      "rows": 2,
+      "failures": 0
+    },
+    "results_manuscript/sim1_p2/sim1_results.csv": {
+      "rows": 1000,
+      "failures": 0
+    },
+    "results_manuscript/sim2_logZ/figs/sim2_summary.csv": {
+      "rows": 192,
+      "failures": 0
+    },
+    "results_manuscript/sim2_logZ/sim2_results.csv": {
+      "rows": 2016,
+      "failures": 56
+    },
+    "results_manuscript/sim3_importance_mle/figs/sim3_center_error_summary.csv": {
+      "rows": 54,
+      "failures": 0
+    },
+    "results_manuscript/sim3_importance_mle/sim3_results.csv": {
+      "rows": 540,
+      "failures": 0
+    },
+    "results_manuscript/sim3_mle_vs_frechet/figs/sim3_center_error_summary.csv": {
+      "rows": 192,
+      "failures": 0
+    },
+    "results_manuscript/sim3_mle_vs_frechet/sim3_results.csv": {
+      "rows": 9600,
+      "failures": 24
+    },
+    "results_manuscript/sim4_sampler/figs/sim4_summary.csv": {
+      "rows": 72,
+      "failures": 0
+    },
+    "results_manuscript/sim4_sampler/sim4_results.csv": {
+      "rows": 3600,
+      "failures": 25
+    }
+  },
+  "total_rows": 17268,
+  "total_failures": 105,
+  "plot_files": 84
+}

@@ -1,0 +1,14 @@
+{
+  "centers": "identity,equicorr,block,near_boundary",
+  "df": 5.0,
+  "distance_restarts": 4,
+  "methods": "leading,laplace,importance,rqmc",
+  "n_jobs": 8,
+  "n_mc": 32768,
+  "outdir": "results_manuscript/sim2_logZ",
+  "p_list": "3,4,5",
+  "proposal_scale": 2.0,
+  "reps": 20,
+  "seed": 20260709,
+  "sigmas": "0.1,0.25,0.5,1.0"
+}

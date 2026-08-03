@@ -1,0 +1,16 @@
+{
+  "centers": "block,identity,equicorr",
+  "distance_restarts": 4,
+  "do_importance_mle": false,
+  "frechet_maxiter": 120,
+  "mle_maxiter": 80,
+  "n_jobs": 8,
+  "n_list": "25,50,100,250",
+  "n_proposal": 16384,
+  "n_z_samples": 8192,
+  "outdir": "results_manuscript/sim3_mle_vs_frechet",
+  "p_list": "3,4",
+  "reps": 100,
+  "seed": 20260709,
+  "sigmas": "0.1,0.25,0.5,1.0"
+}

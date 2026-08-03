@@ -1,0 +1,19 @@
+{
+  "application": "Application 1: rolling financial correlation matrices",
+  "descriptive_stride": 20,
+  "distance_restarts": 4,
+  "inference_stride": 60,
+  "min_eigenvalue": 1e-08,
+  "n_components": 2,
+  "n_generated": 500,
+  "n_iterations": 30,
+  "n_proposal": 8192,
+  "seed": 20260727,
+  "tickers": ["SPY", "EFA", "IEF", "GLD"],
+  "train_end": "2017-12-31",
+  "validation_end": "2020-12-31",
+  "window": 60,
+  "inference_design": "Non-overlapping windows for fitting and evaluation",
+  "descriptive_design": "Overlapping windows for descriptive plots only",
+  "qa_fit_notice": "Leading-normalizer QA Frechet-mixture approximation"
+}

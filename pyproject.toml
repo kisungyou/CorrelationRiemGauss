@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riemannian-gaussian-correlation"
+version = "0.1.0"
+description = "Reproducible examples for quotient-affine Riemannian Gaussian models on correlation matrices"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+notebooks = [
+  "jupyterlab>=4.0",
+  "ipykernel>=6.25",
+  "nbclient>=0.8",
+  "nbformat>=5.9",
+]
+online = ["yfinance>=0.2.65,<1"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

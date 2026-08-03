@@ -1,0 +1,10 @@
+{
+  "n": 100,
+  "n_jobs": 8,
+  "n_sampler": 5000,
+  "outdir": "results_manuscript/sim1_p2",
+  "reps": 1000,
+  "seed": 20260709,
+  "sigma": 0.7,
+  "z0": 0.55
+}

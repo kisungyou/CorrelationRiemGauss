@@ -1,0 +1,5 @@
+model,success,message,elapsed_seconds,score_reference,n_components,n_training_windows
+qa_frechet_mixture,True,ok,1164.8350160121918,leading-normalizer QA Fréchet-mixture approximation,2,50
+raw_offdiag_gmm,True,ok,0.3923468589782715,spherical Gaussian mixture in its named coordinate system,2,50
+fisher_z_gmm,True,ok,0.3918273448944092,spherical Gaussian mixture in its named coordinate system,2,50
+cholesky_gmm,True,ok,0.39934802055358887,spherical Gaussian mixture in its named coordinate system,2,50
